@@ -1,0 +1,27 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.swp
+*.swo
+*~
+
+# Pacotes ZIP (não versionar builds)
+*.zip
+
+# Node modules (se usar npm no futuro)
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+
+# Diretório de artifacts (não é parte da extensão)
+.gemini/

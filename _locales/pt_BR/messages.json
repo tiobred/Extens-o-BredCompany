@@ -1,0 +1,66 @@
+{
+    "extName": {
+        "message": "WhatsApp Privacy BredCompany",
+        "description": "Nome da extensão"
+    },
+    "extDescription": {
+        "message": "Proteção total de privacidade para WhatsApp Web. Oculte mensagens, fotos, nomes e mídias com controles personalizáveis.",
+        "description": "Descrição da extensão"
+    },
+    "popupTitle": {
+        "message": "WhatsApp Privacy BredCompany",
+        "description": "Título do popup"
+    },
+    "tabSettings": {
+        "message": "⚙️ Configurações",
+        "description": "Aba de configurações"
+    },
+    "tabMoreTools": {
+        "message": "🛠️ Mais Ferramentas",
+        "description": "Aba de mais ferramentas"
+    },
+    "toggleAll": {
+        "message": "Ativar Todas as Funcionalidades",
+        "description": "Toggle master"
+    },
+    "blurIntensity": {
+        "message": "Intensidade do Desfoque",
+        "description": "Controle de intensidade"
+    },
+    "blurMessages": {
+        "message": "Desfocar Mensagens",
+        "description": "Opção de desfocar mensagens"
+    },
+    "blurMessagePreviews": {
+        "message": "Desfocar Prévias de Mensagens",
+        "description": "Opção de desfocar prévias"
+    },
+    "blurNames": {
+        "message": "Desfocar Nomes de Usuários/Grupos",
+        "description": "Opção de desfocar nomes"
+    },
+    "blurProfilePics": {
+        "message": "Desfocar Fotos de Perfil",
+        "description": "Opção de desfocar fotos"
+    },
+    "blurMedia": {
+        "message": "Desfocar Imagens",
+        "description": "Opção de desfocar imagens"
+    },
+    "blurMediaGallery": {
+        "message": "Desfocar Galeria de Mídia",
+        "description": "Opção de desfocar galeria"
+    },
+    "blurEntire": {
+        "message": "Desfocar WhatsApp Inteiro",
+        "description": "Modo emergência"
+    },
+    "moreToolsMessage": {
+        "message": "🚀 Mais recursos em breve!",
+        "description": "Mensagem de ferramentas futuras"
+    },
+    "version": {
+        "message": "Versão",
+        "description": "Label de versão"
+    }
+}

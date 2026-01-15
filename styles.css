@@ -1,0 +1,105 @@
+/* WhatsApp Privacy - Professional CSS v2.0 */
+
+:root {
+  --blur-px: 10px;
+  /* Controlado pelo slider do popup */
+}
+
+/* === BLUR PADRÃO === */
+.wa-blur {
+  filter: blur(var(--blur-px)) !important;
+  opacity: 0.6 !important;
+  transition: filter 0.2s ease, opacity 0.2s ease !important;
+  cursor: pointer !important;
+  user-select: none !important;
+}
+
+/* Hover individual - Revela elemento específico */
+.wa-blur:hover {
+  filter: blur(0) !important;
+  opacity: 1 !important;
+  user-select: text !important;
+}
+
+/* === AJUSTES ESPECÍFICOS === */
+
+/* Mídia - Blur mais forte */
+img.wa-blur,
+video.wa-blur,
+div[data-testid="image-thumb"].wa-blur,
+div[data-testid="video-thumb"].wa-blur {
+  filter: blur(15px) !important;
+  opacity: 0.4 !important;
+}
+
+img.wa-blur:hover,
+video.wa-blur:hover {
+  filter: blur(0) !important;
+  opacity: 1 !important;
+}
+
+/* Textos - Garantir legibilidade ao desfocar */
+span.wa-blur {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
+
+/* === MODO EMERGÊNCIA: BLUR TOTAL === */
+#app.wa-blur-all {
+  filter: blur(25px) !important;
+  pointer-events: none !important;
+}
+
+#app.wa-blur-all::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 999998;
+  pointer-events: none;
+}
+
+#app.wa-blur-all::after {
+  content: "🔒 PRIVACY MODE ACTIVE\AClick extension to disable";
+  white-space: pre;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white;
+  padding: 30px 50px;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 999999;
+  pointer-events: all;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  line-height: 1.6;
+}
+
+/* === ANIMAÇÕES SUAVES === */
+.wa-blur {
+  animation: fadeBlur 0.3s ease-in;
+}
+
+@keyframes fadeBlur {
+  from {
+    filter: blur(0);
+    opacity: 1;
+  }
+
+  to {
+    filter: blur(var(--blur-px));
+    opacity: 0.6;
+  }
+}
+
+/* === ACESSIBILIDADE === */
+.wa-blur:focus {
+  outline: 2px solid #25D366;
+  outline-offset: 2px;
+}

@@ -1,0 +1,284 @@
+/* WhatsApp Privacy - Professional UI (Optimized) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 380px;
+    max-height: 600px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+    color: white;
+    padding: 12px 16px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.tabs {
+    display: flex;
+    background: white;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.tab {
+    flex: 1;
+    padding: 10px 8px;
+    border: none;
+    background: white;
+    color: #666;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.tab.active {
+    color: #25D366;
+    border-bottom: 3px solid #25D366;
+}
+
+.tab:hover {
+    background: #f9f9f9;
+}
+
+.tab-content {
+    display: none;
+    background: white;
+    max-height: 480px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Scrollbar customizado */
+.tab-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.tab-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.tab-content::-webkit-scrollbar-thumb {
+    background: #25D366;
+    border-radius: 3px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.1s;
+    min-height: 48px;
+}
+
+.item:hover {
+    background: #f9f9f9;
+}
+
+.item.master {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    border-bottom: 2px solid #25D366;
+}
+
+.item.emergency {
+    background: #ffebee;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    flex: 1;
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    padding: 4px;
+    flex-shrink: 0;
+}
+
+.icon.green {
+    background: #4CAF50;
+    fill: white;
+}
+
+.icon.purple {
+    background: #9C27B0;
+    fill: white;
+}
+
+.icon.blue {
+    background: #2196F3;
+    fill: white;
+}
+
+.icon.cyan {
+    background: #00BCD4;
+    fill: white;
+}
+
+.icon.teal {
+    background: #009688;
+    fill: white;
+}
+
+.icon.orange {
+    background: #FF9800;
+    fill: white;
+}
+
+.icon.pink {
+    background: #E91E63;
+    fill: white;
+}
+
+.icon.indigo {
+    background: #3F51B5;
+    fill: white;
+}
+
+.icon.red {
+    background: #F44336;
+    fill: white;
+}
+
+/* Toggle */
+.toggle {
+    position: relative;
+    width: 44px;
+    height: 22px;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .3s;
+    border-radius: 24px;
+}
+
+.toggle .slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .3s;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+input:checked+.slider {
+    background-color: #25D366;
+}
+
+input:checked+.slider:before {
+    transform: translateX(22px);
+}
+
+/* Intensity Slider */
+.item.intensity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 16px;
+}
+
+.slider-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="range"] {
+    flex: 1;
+    height: 4px;
+    background: #ddd;
+    outline: none;
+    border-radius: 2px;
+    -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    width: 16px;
+    height: 16px;
+    background: #25D366;
+    cursor: pointer;
+    border-radius: 50%;
+    -webkit-appearance: none;
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: #25D366;
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+}
+
+#blurValue {
+    font-weight: 600;
+    color: #25D366;
+    min-width: 38px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.divider {
+    height: 6px;
+    background: #f5f5f5;
+}
+
+.tools-content {
+    padding: 30px 20px;
+    text-align: center;
+    color: #999;
+}
+
+.tools-content p {
+    margin: 6px 0;
+    font-size: 13px;
+}

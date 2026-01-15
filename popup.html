@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="popupTitle">WhatsApp Privacy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+        <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+      </svg>
+      <span data-i18n="popupTitle">WhatsApp Privacy</span>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="settings" data-i18n="tabSettings">⚙️ Settings</button>
+    <button class="tab" data-tab="tools" data-i18n="tabMoreTools">🛠️ More Tools</button>
+  </div>
+
+  <div class="tab-content active" id="settings">
+
+    <!-- Toggle All -->
+    <div class="item master">
+      <div class="label">
+        <svg class="icon green" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M8 12l3 3 5-6" stroke="white" fill="none" stroke-width="2" />
+        </svg>
+        <span data-i18n="toggleAll">Toggle All Privacy Features</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="toggleAll" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur Intensity -->
+    <div class="item intensity">
+      <div class="label">
+        <svg class="icon purple" viewBox="0 0 24 24">
+          <path d="M3 17v2h18v-2H3zM3 5v2h18V5H3zm0 6h18v-2H3v2z" />
+        </svg>
+        <span data-i18n="blurIntensity">Blur Intensity</span>
+      </div>
+      <div class="slider-container">
+        <input type="range" id="blurIntensity" min="5" max="20" value="10" step="1">
+        <span id="blurValue">10px</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Blur Messages -->
+    <div class="item">
+      <div class="label">
+        <svg class="icon blue" viewBox="0 0 24 24">
+          <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" />
+        </svg>
+        <span data-i18n="blurMessages">Blur Messages</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurMessages" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur Last Message Preview -->
+    <div class="item">
+      <div class="label">
+        <svg class="icon cyan" viewBox="0 0 24 24">
+          <path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z" />
+        </svg>
+        <span data-i18n="blurMessagePreviews">Blur Last Message Preview</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurMessagePreviews" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur User/Group Names -->
+    <div class="item">
+      <div class="label">
+        <svg class="icon teal" viewBox="0 0 24 24">
+          <path
+            d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+        </svg>
+        <span data-i18n="blurNames">Blur User/Group Names</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurNames" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur Profile Pictures -->
+    <div class="item">
+      <div class="label">
+        <svg class="icon orange" viewBox="0 0 24 24">
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+        </svg>
+        <span data-i18n="blurProfilePics">Blur Profile Pictures</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurProfilePics" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur Images -->
+    <div class="item">
+      <div class="label">
+        <svg class="icon pink" viewBox="0 0 24 24">
+          <path
+            d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
+        </svg>
+        <span data-i18n="blurMedia">Blur Images</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurMedia" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur Media Gallery -->
+    <div class="item">
+      <div class="label">
+        <svg class="icon indigo" viewBox="0 0 24 24">
+          <path
+            d="M22 16V4c0-1.1-.9-2-2-2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2zm-11-4l2.03 2.71L16 11l4 5H8l3-4zM2 6v14c0 1.1.9 2 2 2h14v-2H4V6H2z" />
+        </svg>
+        <span data-i18n="blurMediaGallery">Blur Media Gallery</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurMediaGallery" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Blur Entire WhatsApp -->
+    <div class="item emergency">
+      <div class="label">
+        <svg class="icon red" viewBox="0 0 24 24">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
+        </svg>
+        <span data-i18n="blurEntire">Blur Entire WhatsApp</span>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blurEntire">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+  </div>
+
+  <div class="tab-content" id="tools">
+    <div class="tools-content">
+      <p data-i18n="moreToolsMessage">🚀 More features coming soon!</p>
+      <p><span data-i18n="version">Version</span> 2.0.0</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

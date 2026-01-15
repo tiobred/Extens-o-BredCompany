@@ -1,0 +1,66 @@
+{
+    "extName": {
+        "message": "WhatsApp Privacy BredCompany",
+        "description": "Extension name"
+    },
+    "extDescription": {
+        "message": "Complete privacy protection for WhatsApp Web. Hide messages, photos, names and media with customizable controls.",
+        "description": "Extension description"
+    },
+    "popupTitle": {
+        "message": "WhatsApp Privacy BredCompany",
+        "description": "Popup title"
+    },
+    "tabSettings": {
+        "message": "⚙️ Settings",
+        "description": "Settings tab"
+    },
+    "tabMoreTools": {
+        "message": "🛠️ More Tools",
+        "description": "More tools tab"
+    },
+    "toggleAll": {
+        "message": "Toggle All Privacy Features",
+        "description": "Master toggle"
+    },
+    "blurIntensity": {
+        "message": "Blur Intensity",
+        "description": "Intensity control"
+    },
+    "blurMessages": {
+        "message": "Blur Messages",
+        "description": "Blur messages option"
+    },
+    "blurMessagePreviews": {
+        "message": "Blur Last Message Preview",
+        "description": "Blur previews option"
+    },
+    "blurNames": {
+        "message": "Blur User/Group Names",
+        "description": "Blur names option"
+    },
+    "blurProfilePics": {
+        "message": "Blur Profile Pictures",
+        "description": "Blur photos option"
+    },
+    "blurMedia": {
+        "message": "Blur Images",
+        "description": "Blur images option"
+    },
+    "blurMediaGallery": {
+        "message": "Blur Media Gallery",
+        "description": "Blur gallery option"
+    },
+    "blurEntire": {
+        "message": "Blur Entire WhatsApp",
+        "description": "Emergency mode"
+    },
+    "moreToolsMessage": {
+        "message": "🚀 More features coming soon!",
+        "description": "Future features message"
+    },
+    "version": {
+        "message": "Version",
+        "description": "Version label"
+    }
+}
