@@ -56,7 +56,7 @@ The Extension does not:
 - ❌ Send data to analytics services
 - ❌ Use tracking pixels or cookies
 - ❌ Connect to external APIs or servers
-- ❌ Share information with advertisers
+- ❌ Share information with advertisers 
 - ❌ Transmit your WhatsApp messages or contacts anywhere
 
 ## Children's Privacy
